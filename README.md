@@ -3,7 +3,8 @@
 Aplicación de escritorio desarrollada en **C# con WinForms** y conexión a base de datos **MySQL**. Permite registrar, visualizar, editar y eliminar viajes visitados.
 
 ## 🖥️ Vista previa
-<!-- Puedes agregar un screenshot aquí arrastrando una imagen -->
+
+[![imagen-2026-03-26-215227737.png](https://i.postimg.cc/DzQ1hn8T/imagen-2026-03-26-215227737.png)](https://postimg.cc/5H0XqcB7)
 
 ## 🚀 Funcionalidades
 - ➕ Registrar nuevos viajes con lugar, descripción, fecha, número y costo
@@ -41,8 +42,6 @@ proyectf/
 │   ├── CAlumnos.cs   — Lógica CRUD de viajes
 │   └── CConexion.cs  — Conexión a MySQL
 ```
-## 📸Fotos-Capturas
-
 
 
 ## 👨‍💻 Autor
